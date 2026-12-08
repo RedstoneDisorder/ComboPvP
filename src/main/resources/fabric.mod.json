@@ -8,7 +8,9 @@
 		"RedstoneDisorder"
 	],
 	"contact": {
-		"sources": "https://github.com/RedstoneDisorder/ComboPvP"
+		"source": "https://github.com/RedstoneDisorder/ComboPvP",
+		"issues": "https://github.com/RedstoneDisorder/ComboPvP/issues",
+		"home": "https://modrinth.com/mod/combo-pvp"
 	},
 	"license": "MIT",
 	"icon": "assets/combo-pvp/icon.png",
